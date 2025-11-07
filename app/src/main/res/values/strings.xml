@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Task_Manager</string>
+    <string name="button">Добавить Задачу</string>
+    <string name="adding_button">Добавить</string>
+    <string name="cancel_button">Вернуться</string>
+    <string name="add_window">Введите задачу</string>
+</resources>
